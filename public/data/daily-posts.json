@@ -1,13 +1,13 @@
 [
   {
-    "id": "2026-12-05-1",
-    "date": "2026-12-05",
+    "id": "2026-12-06-1",
+    "date": "2026-12-06",
     "time": "07:30",
     "pillar": "Educational",
-    "title": "Your Battery Does Not Trust the Calendar",
-    "caption": "Saskatoon’s sharp December cold can expose a weak battery. Before the first freeze, check that your vehicle starts normally, look for corrosion around the terminals, and have the battery and charging system tested if it struggles. Also check tire pressure and tread, since winter roads demand more from every tire.",
-    "image_prompt": "Photorealistic close-up of a car battery in a cold Saskatchewan garage, light frost near the terminals, a mechanic checking voltage with a multimeter, snow visible through the window, natural winter lighting, no logos or text.",
-    "image": "/generated/daily/2026-12-05/2026-12-05-1-educational.png",
+    "title": "Five Cold-Weather Car Checks Before Your Next Drive",
+    "caption": "Cold mornings are hard on batteries, tyres, fluids, wipers, and lights. Before a long drive around Saskatoon, check tyre pressure and tread, top up washer fluid, confirm the lights work, look for warning lights, and make sure your battery is ready for winter. If something doesn’t look right, book mobile service so the issue can be assessed where your car sits instead of taking time to get it to a shop.",
+    "image_prompt": "Photorealistic close-up of a car being inspected outdoors on a cold December morning in Saskatoon, Saskatchewan, mechanic checking tire pressure, battery terminals, windshield washer fluid, and headlights, light snow, natural winter daylight, no people’s faces, no brand logos, no text overlays",
+    "image": "/generated/daily/2026-12-06/2026-12-06-1-educational.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "2026-12-05-2",
-    "date": "2026-12-05",
+    "id": "2026-12-06-2",
+    "date": "2026-12-06",
     "time": "10:15",
     "pillar": "Meme",
-    "title": "The Morning Commute Has a Plot Twist",
-    "caption": "Driver: “That warning light is nothing.” Battery two minutes later: “You had every chance to listen.” If your car starts hesitantly, squeaks, or shows electrical warnings in the cold, get it checked before it turns your commute into a roadside story.",
-    "image_prompt": "Humorous split-panel scene of a bundled-up Saskatoon driver sitting in a frosty car looking confused, while an anthropomorphized car battery glares from the engine bay, playful winter mood, photorealistic, no text or logos.",
-    "image": "/generated/daily/2026-12-05/2026-12-05-2-meme.png",
+    "title": "When the Temperature Drops and Your Car Says “We Need to Talk”",
+    "caption": "That slow turn. That little cough. That extra pause before it starts. Cold weather has a funny way of making a small battery problem sound very dramatic. If your Saskatoon car is struggling to start, it may be worth having it checked before the morning gets busier.",
+    "image_prompt": "Humorous photorealistic scene of a car parked in light snow in Saskatoon on a December morning, hood slightly open while the battery is inspected with a handheld tester, expressive but believable vehicle posture, winter parka hanging nearby, natural daylight, no brand logos, no text overlays",
+    "image": "/generated/daily/2026-12-06/2026-12-06-2-meme.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -32,14 +32,14 @@
     ]
   },
   {
-    "id": "2026-12-05-3",
-    "date": "2026-12-05",
+    "id": "2026-12-06-3",
+    "date": "2026-12-06",
     "time": "12:45",
     "pillar": "Entertaining",
-    "title": "The Dash Lights Are Telling a Story",
-    "caption": "That little light may mean the vehicle is fine, but it is also a great way to make your morning mysterious. If a warning stays on or the car starts behaving differently in the cold, have it checked instead of adding “mystery dashboard light” to your holiday to-do list.",
-    "image_prompt": "Cheerful photorealistic scene inside a car on a snowy Saskatoon street, colourful dashboard lights glowing, a driver enjoying a warm drink and smiling, light frost on the windshield, cozy winter atmosphere, no readable text or logos.",
-    "image": "/generated/daily/2026-12-05/2026-12-05-3-entertaining.png",
+    "title": "The Unwritten Saskatchewan Winter Driving Playlist",
+    "caption": "Defrosting windows, scraping snow, packing an emergency kit, and listening for the heater to reach full power. The soundtrack changes, but every Saskatchewan driver knows the winter routine. A quick pre-drive check can help make the day less eventful—and if something sounds off, a mobile mechanic can come to you instead of interrupting the whole plan.",
+    "image_prompt": "Photorealistic winter scene in Saskatoon, Saskatchewan, a driver standing beside a snow-covered car during a gentle snowfall, clearing frost from the windshield and checking the vehicle, warm interior lights, candid lifestyle composition, natural colours, no visible brand logos, no text overlays",
+    "image": "/generated/daily/2026-12-06/2026-12-06-3-entertaining.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -48,14 +48,14 @@
     ]
   },
   {
-    "id": "2026-12-05-4",
-    "date": "2026-12-05",
+    "id": "2026-12-06-4",
+    "date": "2026-12-06",
     "time": "16:30",
     "pillar": "Serious",
-    "title": "Winter Breakdown Safety Comes First",
-    "caption": "If your vehicle becomes stranded, move to a safe location if possible, turn on your hazard lights, and stay behind a barrier or well away from traffic when you can. Call roadside assistance or a mobile mechanic, share your exact location, and wait somewhere safe and visible. Do not stand in the roadway or attempt repairs in unsafe conditions.",
-    "image_prompt": "Photorealistic winter roadside scene in Saskatoon, a safely parked vehicle with hazard lights on, one person waiting in a well-lit safe area away from traffic, another vehicle approaching slowly, snow and clear road markings, calm and responsible tone, no text or logos.",
-    "image": "/generated/daily/2026-12-05/2026-12-05-4-serious.png",
+    "title": "Your Car’s Warning Lights Deserve Attention",
+    "caption": "Battery, oil-pressure, brake, or check-engine warning lights should not be ignored. If a light comes on, reduce unnecessary driving and arrange a proper assessment. If the engine cranks slowly, makes unusual noises, or stalls, avoid repeatedly trying to start it and request roadside help. Fixaur Mobile Mechanic can help assess the vehicle at its location in Saskatoon, helping you avoid an unnecessary tow or a long wait at a shop.",
+    "image_prompt": "Serious photorealistic automotive scene in Saskatoon, Saskatchewan, a mobile mechanic using a diagnostic scanner inside a parked car on a snowy street, illuminated dashboard warning indicator visible but not legible, focused professional atmosphere, winter daylight, no brand logos, no text overlays",
+    "image": "/generated/daily/2026-12-06/2026-12-06-4-serious.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -64,14 +64,14 @@
     ]
   },
   {
-    "id": "2026-12-05-5",
-    "date": "2026-12-05",
+    "id": "2026-12-06-5",
+    "date": "2026-12-06",
     "time": "19:00",
     "pillar": "Competitive",
-    "title": "A Mechanic Where Your Car Already Is",
-    "caption": "If your vehicle starts but needs attention, having a mobile mechanic come to you can make the day easier. They can assess the vehicle at your location and may help you avoid an unnecessary tow or a long wait at the shop. Describe the symptom clearly and have the vehicle parked somewhere safe and accessible.",
-    "image_prompt": "Photorealistic mobile mechanic van parked safely on a snowy residential street in Saskatoon, technician inspecting a vehicle in a well-marked area, respectful distance, clear winter daylight, convenient neighborhood service atmosphere, no brand names or text.",
-    "image": "/generated/daily/2026-12-05/2026-12-05-5-competitive.png",
+    "title": "Car Trouble? Bring the Mechanic to the Car",
+    "caption": "Stranded at home? Stuck after a long day in Saskatoon? Instead of arranging a tow and waiting around at a shop, book a mobile mechanic to assess the issue where the car is parked. That convenience may help avoid an unnecessary tow or shop wait, and it keeps the day moving.",
+    "image_prompt": "Photorealistic scene of a mobile mechanic working on a car in a residential driveway in Saskatoon, Saskatchewan, compact service vehicle nearby, light snow and clear winter afternoon, mechanic checking the battery and charging system, practical and welcoming mood, no tow truck, no shop queue, no brand logos, no text overlays",
+    "image": "/generated/daily/2026-12-06/2026-12-06-5-competitive.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
