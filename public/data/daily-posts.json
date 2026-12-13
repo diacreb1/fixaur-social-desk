@@ -1,13 +1,13 @@
 [
   {
-    "id": "2026-12-12-1",
-    "date": "2026-12-12",
+    "id": "2026-12-13-1",
+    "date": "2026-12-13",
     "time": "07:30",
     "pillar": "Educational",
-    "title": "Why Your Car Might Struggle on a Saskatoon December Morning",
-    "caption": "Extreme cold can make starting issues more likely. Before heading out, check your tire pressure and inspect the battery for corrosion or swelling. If your vehicle will not start, note whether the lights come on and which warning messages appear. A mobile mechanic can help assess battery, starter, and charging-system concerns at your location.",
-    "image_prompt": "A mobile mechanic beside a car in a snowy Saskatoon driveway, checking the battery while holding a diagnostic tablet, natural overcast winter daylight, realistic local scene, no logos, no text",
-    "image": "/generated/daily/2026-12-12/2026-12-12-1-educational.png",
+    "title": "Cold Weather Can Make Car Batteries Harder to Start",
+    "caption": "Extreme cold can weaken a car battery, especially as temperatures fall in Saskatoon. If your engine turns over slowly, lights dim, or the starter sounds sluggish, have the battery and charging system checked. A mobile mechanic can assess the issue where your car is parked, helping you avoid an unnecessary tow.",
+    "image_prompt": "Photorealistic early-winter morning in Saskatoon with a parked car showing subtle battery warning light, light frost on the windshield, snowy streets, natural overcast daylight, no people, no logos, no text",
+    "image": "/generated/daily/2026-12-13/2026-12-13-1-educational.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "2026-12-12-2",
-    "date": "2026-12-12",
+    "id": "2026-12-13-2",
+    "date": "2026-12-13",
     "time": "10:15",
     "pillar": "Meme",
-    "title": "Saskatoon in December: The Car Has Entered Its Loading Spinner",
-    "caption": "You press Start. The dashboard flickers. The windshield freezes. Meanwhile, the vehicle is still buffering. If cold mornings have your car acting dramatic, a mobile mechanic can come to you and help diagnose the issue.",
-    "image_prompt": "Humorous winter scene in Saskatoon, car dashboard glowing while a huge digital loading spinner appears through the frosted windshield, light snow, realistic photo style, no brand logos, no text",
-    "image": "/generated/daily/2026-12-12/2026-12-12-2-meme.png",
+    "title": "When the Car Says ‘Cold Start’ but You Say ‘Personal Attack’",
+    "caption": "The temperature drops, the engine gives one dramatic cough, and suddenly it’s a standoff between you and the dashboard. That’s when a mobile mechanic in Saskatoon can come to you—no trip to the shop, no waiting room, just help where the car already is.",
+    "image_prompt": "Humorous photorealistic scene of a frost-covered car in a snowy Saskatoon driveway with the windshield making a comically stern face, person standing outside in winter jacket reacting with exaggerated surprise, clean composition, no text, no logos",
+    "image": "/generated/daily/2026-12-13/2026-12-13-2-meme.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -32,14 +32,14 @@
     ]
   },
   {
-    "id": "2026-12-12-3",
-    "date": "2026-12-12",
+    "id": "2026-12-13-3",
+    "date": "2026-12-13",
     "time": "12:45",
     "pillar": "Entertaining",
-    "title": "The Unofficial Checklist for Every Saskatchewan Winter Drive",
-    "caption": "Gloves on. Scraper in the cup holder. Phone charged. Emergency kit packed. And a mental note that Saskatoon roads can turn icy fast. A little preparation can make the commute less chaotic—and a mobile mechanic can handle vehicle concerns without sending you across town to a shop.",
-    "image_prompt": "Cozy Saskatchewan winter car interior with gloves, ice scraper, charged phone, folded emergency blanket, and softly falling snow outside the windshield, realistic lifestyle photography, no logos, no text",
-    "image": "/generated/daily/2026-12-12/2026-12-12-3-entertaining.png",
+    "title": "A Mechanic Who Comes to the Car",
+    "caption": "Picture this: your car is not going anywhere, but you do not need to go to the shop either. Fixaur Mobile Mechanic brings the diagnostic visit to you in Saskatoon—saving you the cold walk, the parking search, and the shop wait before anyone can take a look.",
+    "image_prompt": "Cinematic photorealistic winter street in Saskatoon with a mobile mechanic van parked safely behind a stationary car, light snowfall, warm shop lighting reflected from nearby garages, friendly atmosphere, no readable branding, no text",
+    "image": "/generated/daily/2026-12-13/2026-12-13-3-entertaining.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -48,14 +48,14 @@
     ]
   },
   {
-    "id": "2026-12-12-4",
-    "date": "2026-12-12",
+    "id": "2026-12-13-4",
+    "date": "2026-12-13",
     "time": "16:30",
     "pillar": "Serious",
-    "title": "Stranded in Saskatoon? Start With the Vehicle’s Warning Signs",
-    "caption": "If a vehicle will not start or a warning light appears, stay inside if the road is unsafe and contact roadside assistance. Note the warning message, listen for unusual sounds, and share the vehicle’s location. If a mobile mechanic is appropriate, they can assess the vehicle where it sits, helping you avoid an unnecessary tow or shop wait when the issue can be handled on-site.",
-    "image_prompt": "Winter roadside assistance scene on a snowy Saskatoon street, a mobile mechanic safely inspecting a vehicle while the driver remains inside, clear road conditions, calm professional atmosphere, realistic photography, no logos, no text",
-    "image": "/generated/daily/2026-12-12/2026-12-12-4-serious.png",
+    "title": "Before a Long Winter Drive, Give Your Car Attention",
+    "caption": "Before travelling outside Saskatoon, pay attention to slow starts, warning lights, fluid leaks, unusual noises, or tires that look improperly inflated. Early checks can help prevent breakdowns. If something does not seem right, request an on-site mobile inspection instead of driving a questionable car farther.",
+    "image_prompt": "Serious photorealistic close-up of a mobile mechanic safely inspecting a car’s battery, lights, and fluid levels in a snowy residential Saskatoon setting, neat winter workwear, careful professional handling, no unsafe actions, no text, no logos",
+    "image": "/generated/daily/2026-12-13/2026-12-13-4-serious.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -64,14 +64,14 @@
     ]
   },
   {
-    "id": "2026-12-12-5",
-    "date": "2026-12-12",
+    "id": "2026-12-13-5",
+    "date": "2026-12-13",
     "time": "19:00",
     "pillar": "Competitive",
-    "title": "Vehicle Trouble Should Not Mean a Towing Decision Too Soon",
-    "caption": "For some minor vehicle issues, getting a mobile mechanic to assess the vehicle first may help you avoid an unnecessary tow or a long wait at a repair shop. Mobile service brings diagnosis and repair to your location in Saskatoon, with the vehicle’s safety and the recommended course of action always taking priority.",
-    "image_prompt": "Mobile mechanic working on a car in a residential Saskatoon neighborhood during winter, service van nearby, professional and approachable atmosphere, realistic local photography, no logos, no text",
-    "image": "/generated/daily/2026-12-12/2026-12-12-5-competitive.png",
+    "title": "Skip the Shop Queue—Keep Your Car Where It Is",
+    "caption": "Need a car assessment in Saskatoon? Choose the convenience of a mechanic who comes to your location. No unnecessary trip to the shop and no time spent waiting for a service bay—your vehicle stays where it is while the inspection happens.",
+    "image_prompt": "Photorealistic comparison-free scene of a mobile mechanic working beside a car in a convenient Saskatoon parking area, snowy downtown background, organized service van, calm confident mood, emphasizing on-site convenience, no tow truck, no shop queue, no text, no logos",
+    "image": "/generated/daily/2026-12-13/2026-12-13-5-competitive.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
