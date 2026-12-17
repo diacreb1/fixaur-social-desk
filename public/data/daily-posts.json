@@ -1,13 +1,13 @@
 [
   {
-    "id": "2026-12-16-1",
-    "date": "2026-12-16",
+    "id": "2026-12-17-1",
+    "date": "2026-12-17",
     "time": "07:30",
     "pillar": "Educational",
-    "title": "What Does a Cold Morning Do to Your Battery?",
-    "caption": "Saskatoon’s December cold can expose a weak battery that seemed fine yesterday. If your car cranks slowly, lights flicker, or the engine struggles to start, have the battery and charging system checked. A mobile mechanic can assess the issue where your vehicle is parked, helping you avoid an unnecessary tow or a long wait at a shop.",
-    "image_prompt": "A friendly mobile mechanic in a winter jacket inspecting a car battery beside a parked vehicle on a snowy Saskatoon street, clean documentary photography, natural winter daylight, no logos, no text",
-    "image": "/generated/daily/2026-12-16/2026-12-16-1-educational.png",
+    "title": "What your check engine light can—and can’t—tell you",
+    "caption": "A steady check engine light often points to a sensor or emissions issue, while a flashing one can mean the engine needs attention soon. If either appears, note whether the car is driving normally and book a diagnostic check promptly. In Saskatoon, we can help narrow down the cause before you decide on repairs.",
+    "image_prompt": "Mobile mechanic inspecting a Saskatoon vehicle's engine bay under clear winter daylight, diagnostic scanner in hand, realistic documentary photography, no logos, no text",
+    "image": "/generated/daily/2026-12-17/2026-12-17-1-educational.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "2026-12-16-2",
-    "date": "2026-12-16",
+    "id": "2026-12-17-2",
+    "date": "2026-12-17",
     "time": "10:15",
     "pillar": "Meme",
-    "title": "My Car and Cold Mornings Have a Complicated Relationship",
-    "caption": "My car: starts perfectly when I’m already late. Then a cold morning comes along and asks for attention. If yours sounds like it’s making a case for staying in bed, get it checked before the trip gets worse.",
-    "image_prompt": "A humorous staged scene of a car wearing a tiny winter scarf beside a snow-covered residential street in Saskatoon, playful but realistic automotive photography, no people, no logos, no text",
-    "image": "/generated/daily/2026-12-16/2026-12-16-2-meme.png",
+    "title": "When the check engine light starts acting dramatic",
+    "caption": "Me: “It’s probably nothing.”\nThe check engine light: flashing like it has a personal announcement.\nTranslation: get it checked sooner, not later. We’ll help you find the issue without the unnecessary guesswork.",
+    "image_prompt": "Humorous realistic photo of a glowing dashboard warning light in a parked vehicle on a snowy Saskatoon street, subtle comedic mood, no brand logos, no readable text",
+    "image": "/generated/daily/2026-12-17/2026-12-17-2-meme.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -32,14 +32,14 @@
     ]
   },
   {
-    "id": "2026-12-16-3",
-    "date": "2026-12-16",
+    "id": "2026-12-17-3",
+    "date": "2026-12-17",
     "time": "12:45",
     "pillar": "Entertaining",
-    "title": "The Dramatic Entrance Nobody Asked For",
-    "caption": "You pull into a parking lot, turn off the engine, and hear one last little cough from under the hood. Dramatic? Sure. Convenient? Not really. If your vehicle has started making unusual noises, a mobile mechanic can come to you and help identify what’s happening without taking your car to the shop.",
-    "image_prompt": "A small car parked in a downtown Saskatoon parking area with a playful puff of steam beneath the hood, cinematic but believable winter scene, no logos, no text",
-    "image": "/generated/daily/2026-12-16/2026-12-16-3-entertaining.png",
+    "title": "Saskatoon winter parking survival checklist",
+    "caption": "Scraped doors, mystery snowbanks, and one frozen glove missing from the glovebox. Before your next cold commute, take a quick walk around your car: check tire pressure, clear snow from lights and sensors, and look for obvious leaks or damage. A two-minute check can prevent a much longer roadside headache.",
+    "image_prompt": "Winter morning in Saskatoon with a car parked beside packed snow, footprints around the vehicle, frosted windshield and clear headlights, realistic local scene, no people, no text",
+    "image": "/generated/daily/2026-12-17/2026-12-17-3-entertaining.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -48,14 +48,14 @@
     ]
   },
   {
-    "id": "2026-12-16-4",
-    "date": "2026-12-16",
+    "id": "2026-12-17-4",
+    "date": "2026-12-17",
     "time": "16:30",
     "pillar": "Serious",
-    "title": "When Should You Get a No-Start Check?",
-    "caption": "A no-start issue can come from several places, including the battery, charging system, ignition system, or fuel system. If your vehicle will not start and you notice warning lights, unusual sounds, or a fuel smell, do not keep cranking it. Arrange a proper inspection. Mobile service can bring the diagnostic process to your location and may help you avoid an unnecessary tow or shop wait.",
-    "image_prompt": "A professional mobile mechanic using a diagnostic scanner beside a vehicle parked safely in a residential area of Saskatoon in December, focused and trustworthy atmosphere, no logos, no text",
-    "image": "/generated/daily/2026-12-16/2026-12-16-4-serious.png",
+    "title": "Battery trouble or something else? Start with the basics",
+    "caption": "Slow cranking, dim lights, or a battery that won’t hold a charge can be confusing. We’ll check the battery, charging system, and visible connections, then test other likely causes instead of replacing parts on a guess. If your vehicle won’t start, describe the symptoms clearly when you call and tell us where the car is parked.",
+    "image_prompt": "Professional mobile mechanic using a multimeter to test a vehicle battery in a residential Saskatoon driveway in winter, clean and safe work area, realistic photography, no logos, no text",
+    "image": "/generated/daily/2026-12-17/2026-12-17-4-serious.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -64,14 +64,14 @@
     ]
   },
   {
-    "id": "2026-12-16-5",
-    "date": "2026-12-16",
+    "id": "2026-12-17-5",
+    "date": "2026-12-17",
     "time": "19:00",
     "pillar": "Competitive",
-    "title": "Car Trouble Shouldn’t Mean Extra Errands",
-    "caption": "Already dealing with a warning light or a vehicle that won’t start? Another trip to a repair shop may be the last thing you need. A mobile mechanic comes to your location in Saskatoon, so the vehicle stays put while the inspection happens there. That convenience may help you avoid an unnecessary tow or a lengthy shop wait.",
-    "image_prompt": "A mobile mechanic working directly beside a customer’s vehicle in a snowy Saskatoon driveway, service van in the background, practical and welcoming mood, no logos, no text",
-    "image": "/generated/daily/2026-12-16/2026-12-16-5-competitive.png",
+    "title": "Mobile mechanic convenience for cold-weather breakdowns",
+    "caption": "Stranded in a Saskatoon parking lot or stuck at home after a cold snap? A mobile mechanic can come to you, assess the issue on site, and help determine the next step—potentially avoiding an unnecessary tow or the wait at a repair shop. Share your location, vehicle details, and symptoms so we can plan the visit efficiently.",
+    "image_prompt": "Mobile mechanic van parked on a snowy Saskatoon residential street beside a disabled sedan, technician preparing tools outside, realistic winter atmosphere, no brand logos, no text",
+    "image": "/generated/daily/2026-12-17/2026-12-17-5-competitive.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
