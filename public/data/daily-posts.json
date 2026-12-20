@@ -1,13 +1,13 @@
 [
   {
-    "id": "2026-12-19-1",
-    "date": "2026-12-19",
+    "id": "2026-12-20-1",
+    "date": "2026-12-20",
     "time": "07:30",
     "pillar": "Educational",
-    "title": "Cold Weather Can Make Car Trouble Easier to Spot",
-    "caption": "Saskatoon’s December cold often makes dead batteries, frozen locks, and tire-pressure changes harder to ignore. If your vehicle struggles to start or sounds different on a freezing morning, contact Fixaur Mobile Mechanic for mobile diagnostics and assistance where you are parked. Never force a frozen lock or try to warm a battery with an open flame.",
-    "image_prompt": "Early-morning street in Saskatoon during a December snowfall, a friendly mobile mechanic in winter clothing inspecting a car battery with a diagnostic tool, natural winter light, realistic local setting, no text, no logos.",
-    "image": "/generated/daily/2026-12-19/2026-12-19-1-educational.png",
+    "title": "Cold mornings put more strain on your car battery",
+    "caption": "Saskatoon winter temperatures can make an aging battery harder on your vehicle. A mobile battery and charging-system check can help identify a weak battery or charging issue before you’re stranded. If the battery and starter are operating normally, you may avoid an unnecessary tow.",
+    "image_prompt": "Photorealistic early-morning scene in a Saskatoon residential neighbourhood, light snow on parked cars, a mechanic in winter workwear checking a car battery with a handheld tester, subtle city context, natural daylight, no text or logos.",
+    "image": "/generated/daily/2026-12-20/2026-12-20-1-educational.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "2026-12-19-2",
-    "date": "2026-12-19",
+    "id": "2026-12-20-2",
+    "date": "2026-12-20",
     "time": "10:15",
     "pillar": "Meme",
-    "title": "When the Car Says ‘L-L-L-Loose’ Before the Morning Even Starts",
-    "caption": "The forecast said cold. The battery said colder. This is your sign to call Fixaur Mobile Mechanic for mobile help in Saskatoon, so you can stay beside the toasty drink while your car gets some attention. Please do not turn the defroster on full blast while the engine is off.",
-    "image_prompt": "Humorous winter scene in Saskatoon, a car dashboard glowing with frost on the windshield, a driver wrapped in a blanket holding a steaming mug, mobile mechanic approaching in the background, realistic photography, no text, no logos.",
-    "image": "/generated/daily/2026-12-19/2026-12-19-2-meme.png",
+    "title": "Your car has officially entered hibernation",
+    "caption": "That first frosty start feels like your car is still asleep. If turning the key produces a sluggish start, your battery may need attention—especially during a cold Saskatoon winter.",
+    "image_prompt": "Humorous photorealistic image of a snow-covered car in a Saskatoon driveway looking sleepy, with a cartoon bear hibernating visible through the windshield, playful winter mood, no text or logos.",
+    "image": "/generated/daily/2026-12-20/2026-12-20-2-meme.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -32,14 +32,14 @@
     ]
   },
   {
-    "id": "2026-12-19-3",
-    "date": "2026-12-19",
+    "id": "2026-12-20-3",
+    "date": "2026-12-20",
     "time": "12:45",
     "pillar": "Entertaining",
-    "title": "A December Road Trip Playlist for the Mechanic in the Passenger Seat",
-    "caption": "Nothing improves a frosty Saskatoon drive like a playlist made by someone clearly enjoying the radio a little too much. Keep your eyes on the road, your phone mounted safely, and your winter emergency kit in the car. If the vehicle starts making a new sound, let Fixaur Mobile Mechanic take a look.",
-    "image_prompt": "Cheerful inside view of a winter vehicle driving through Saskatoon, driver smiling at the road while a mobile mechanic passenger chooses music on a phone in a secure mount, snowy streets visible through the windshield, realistic style, no text, no logos.",
-    "image": "/generated/daily/2026-12-19/2026-12-19-3-entertaining.png",
+    "title": "The Saskatoon winter car-check checklist",
+    "caption": "Before the deep cold settles in, check your tires, battery, winter supplies, lights, and fluid levels. Keep a phone charger, blanket, and small flashlight in the car for unexpected stops. A mobile mechanic can also come to your driveway so you do not have to wait at a shop.",
+    "image_prompt": "Realistic overhead view of a tidy winter emergency kit inside a parked vehicle in Saskatoon: phone charger, blanket, flashlight, scraper, and winter gloves, with frost on the windshield, soft morning light, no text or logos.",
+    "image": "/generated/daily/2026-12-20/2026-12-20-3-entertaining.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -48,14 +48,14 @@
     ]
   },
   {
-    "id": "2026-12-19-4",
-    "date": "2026-12-19",
+    "id": "2026-12-20-4",
+    "date": "2026-12-20",
     "time": "16:30",
     "pillar": "Serious",
-    "title": "Roadside Readiness Before the Next Cold Snap",
-    "caption": "December in Saskatoon can bring icy roads, blowing snow, and bitter temperatures. Keep your phone charged, your emergency kit stocked, and enough fuel for your trip. If your vehicle stalls or develops a warning light, move to a safe location, turn on your hazard lights, and contact Fixaur Mobile Mechanic for mobile roadside assistance. Stay inside where it is safe and call emergency services if there is immediate danger.",
-    "image_prompt": "Saskatoon winter roadside at dusk, an immobilized car safely parked with hazard lights on, a mobile mechanic approaching with professional equipment, snow-covered road, serious and trustworthy mood, realistic photography, no text, no logos.",
-    "image": "/generated/daily/2026-12-19/2026-12-19-4-serious.png",
+    "title": "A dead battery in a Saskatchewan winter is no joke",
+    "caption": "Extreme cold can leave a vehicle unable to start, and a failed battery may strand you away from help. If your vehicle will not start, stay in a safe location, keep the exhaust pipe clear of snow, and arrange roadside assistance rather than trying to warm the vehicle in a closed garage.",
+    "image_prompt": "Documentary-style image of a vehicle safely parked on a clear Saskatoon street after a winter breakdown, light blowing snow, subtle downtown background, mechanic approaching with professional roadside equipment, no visible exhaust or people near the tailpipe, no text or logos.",
+    "image": "/generated/daily/2026-12-20/2026-12-20-4-serious.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -64,14 +64,14 @@
     ]
   },
   {
-    "id": "2026-12-19-5",
-    "date": "2026-12-19",
+    "id": "2026-12-20-5",
+    "date": "2026-12-20",
     "time": "19:00",
     "pillar": "Competitive",
-    "title": "Car Trouble, Not Another Errand",
-    "caption": "Already dealing with a dead battery, warning light, or roadside issue in Saskatoon? Fixaur Mobile Mechanic comes to the vehicle’s location, helping you avoid an unnecessary tow or a long wait at a repair shop. Call when your car is in a safe place, and we’ll help you get the issue assessed with less hassle.",
-    "image_prompt": "Mobile mechanic servicing a car directly in a safe Saskatoon parking area during winter, emphasizing convenient on-location help, tool cart beside the vehicle, snowy city background, professional realistic photography, no text, no logos.",
-    "image": "/generated/daily/2026-12-19/2026-12-19-5-competitive.png",
+    "title": "Car trouble? Skip the shop queue and get the check where you are",
+    "caption": "Fixaur Mobile Mechanic comes to you in Saskatoon. A convenient driveway or roadside inspection can help determine what is happening without taking time out of your day to wait at a repair shop. If testing shows your battery is fine, you may avoid an unnecessary tow.",
+    "image_prompt": "Photorealistic mobile mechanic servicing a car directly in a snowy Saskatoon driveway, diagnostic equipment beside the vehicle, warm work lights, natural residential setting, no shop signage, no text or logos.",
+    "image": "/generated/daily/2026-12-20/2026-12-20-5-competitive.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
