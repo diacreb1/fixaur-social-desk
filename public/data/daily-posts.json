@@ -1,13 +1,13 @@
 [
   {
-    "id": "2026-12-24-1",
-    "date": "2026-12-24",
+    "id": "2026-12-25-1",
+    "date": "2026-12-25",
     "time": "07:30",
     "pillar": "Educational",
-    "title": "What Your Car’s Battery Warning Light Is Telling You",
-    "caption": "If your battery light comes on, avoid turning the engine on and off repeatedly. Note when it appears—especially at startup or while driving—and arrange a battery check as soon as practical. In Saskatoon’s cold, a warning light can be worth investigating before you’re stuck.",
-    "image_prompt": "Photorealistic close-up of a car battery warning light illuminated on a dashboard in a parked vehicle on a snowy Saskatoon street, technician holding a diagnostic scanner, winter daylight, clean local setting, no logos, 4:5 vertical format.",
-    "image": "/generated/daily/2026-12-24/2026-12-24-1-educational.png",
+    "title": "How to Prepare Your Car for Cold Canadian Mornings",
+    "caption": "Cold weather can expose worn batteries, aging belts and underinflated tires. Before your next winter drive, check your tire pressure and tread, listen for unusual noises, make sure your lights work, and have your battery tested if starting feels slow. If warning lights appear, avoid continuing to drive and arrange an inspection. Fixaur Mobile Mechanic comes to you in Saskatoon, so you can get help without an unnecessary trip to a shop.",
+    "image_prompt": "A friendly mobile mechanic in a clean service van inspecting a car's tires and battery on a snowy Saskatoon street, winter daylight, realistic documentary photography, no logos, no visible brand names",
+    "image": "/generated/daily/2026-12-25/2026-12-25-1-educational.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "2026-12-24-2",
-    "date": "2026-12-24",
+    "id": "2026-12-25-2",
+    "date": "2026-12-25",
     "time": "10:15",
     "pillar": "Meme",
-    "title": "When the Garage Queue Hits Different",
-    "caption": "“I’ll just drop it off.” Meanwhile, the coffee is cold, the snow is melting, and your day is disappearing in a shop queue. A mobile mechanic can assess the issue where your car already is, helping you avoid the waiting room and an unnecessary tow.",
-    "image_prompt": "Humorous winter scene of a vehicle owner sitting in a busy automotive shop waiting area, staring at a wall clock with melting snow on the window, contrasting with a mobile mechanic working beside the car outside, Saskatoon, playful tone, no brand logos, 4:5 vertical format.",
-    "image": "/generated/daily/2026-12-24/2026-12-24-2-meme.png",
+    "title": "Christmas Morning Plan: Unwrap a New Tire Instead of a New Toy",
+    "caption": "The kids unwrap presents. You inspect tread depth, check tire pressure and wonder whether the battery will make it through the holidays. A little car maintenance now can prevent a very inconvenient Christmas Day breakdown—and yes, the tire upgrade is technically for everyone in the passenger seat.",
+    "image_prompt": "Playful winter scene with wrapped automotive presents under a small decorated Christmas tree beside a parked car, a mobile mechanic holding a tire, humorous but realistic Saskatoon setting, no logos, no text",
+    "image": "/generated/daily/2026-12-25/2026-12-25-2-meme.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -32,14 +32,14 @@
     ]
   },
   {
-    "id": "2026-12-24-3",
-    "date": "2026-12-24",
+    "id": "2026-12-25-3",
+    "date": "2026-12-25",
     "time": "12:45",
     "pillar": "Entertaining",
-    "title": "A Christmas Eve Car Care Game Plan",
-    "caption": "Wrap up the gifts, brave the cold, and keep your plans moving. If something sounds, feels, or looks off with your vehicle, get it checked rather than hoping it sorts itself out. Convenience starts with having the assessment handled where you are.",
-    "image_prompt": "Festive yet practical winter scene in Saskatoon, mobile mechanic inspecting a car curbside while the owner carries grocery bags and a wrapped present, light snowfall, neighborhood setting, natural expressions, no text, no logos, 4:5 vertical format.",
-    "image": "/generated/daily/2026-12-24/2026-12-24-3-entertaining.png",
+    "title": "A Mechanic, a Christmas Playlist and One Very Suspicious Noise",
+    "caption": "You know the car sounds fine. Then it makes one noise that could be a loose bolt, a festive coincidence or your personal invitation to roadside assistance. Instead of guessing, book a mobile inspection and let a mechanic investigate where you are. Snowy roads, busy holidays and cold starts are better faced with a plan than a dramatic soundtrack.",
+    "image_prompt": "A mobile mechanic standing beside a car in Saskatoon during light snowfall, listening attentively with a diagnostic tool, amused expression, cozy Christmas lights glowing in the background, cinematic realism, no logos, no text",
+    "image": "/generated/daily/2026-12-25/2026-12-25-3-entertaining.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -48,14 +48,14 @@
     ]
   },
   {
-    "id": "2026-12-24-4",
-    "date": "2026-12-24",
+    "id": "2026-12-25-4",
+    "date": "2026-12-25",
     "time": "16:30",
     "pillar": "Serious",
-    "title": "Don’t Let a Small Warning Become a Big Problem",
-    "caption": "Fluid leaks, warning lights, unusual noises, and steering or braking concerns should not be ignored. Share what you’re noticing and arrange a proper assessment. On Christmas Eve, getting the issue checked at your location can help reduce the need for an unnecessary tow or a long shop wait.",
-    "image_prompt": "Documentary-style image of a mobile mechanic carefully inspecting the underside and engine bay of a car in a snowy Saskatoon residential area, vehicle safely parked, tools organized, overcast winter light, no logos, no text, 4:5 vertical format.",
-    "image": "/generated/daily/2026-12-24/2026-12-24-4-serious.png",
+    "title": "Winter Breakdowns Happen When You Least Expect Them",
+    "caption": "A dead battery, a tire issue or a lost key can turn a holiday plan into a tow-truck plan. On icy days in Saskatoon, keep emergency supplies in your vehicle, stay charged with your phone, and do not drive if warning indicators or unsafe noises appear. If something goes wrong, Fixaur Mobile Mechanic can come to your location and help diagnose the issue without the extra trip to a repair shop.",
+    "image_prompt": "Concerned driver beside a safely parked vehicle on a snowy Saskatoon road, mobile mechanic arriving in a service van, winter roadside atmosphere, respectful and realistic, no logos, no text",
+    "image": "/generated/daily/2026-12-25/2026-12-25-4-serious.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
@@ -64,14 +64,14 @@
     ]
   },
   {
-    "id": "2026-12-24-5",
-    "date": "2026-12-24",
+    "id": "2026-12-25-5",
+    "date": "2026-12-25",
     "time": "19:00",
     "pillar": "Competitive",
-    "title": "Your Car Is Already Outside—So Is the Repair Expertise",
-    "caption": "Why drive a problem car to a shop and wait there? For convenient vehicle diagnostics and maintenance, a mobile mechanic comes to your location in Saskatoon, helping you avoid an unnecessary tow and the time spent sitting in a repair-shop queue.",
-    "image_prompt": "Wide photorealistic scene of a well-equipped mobile mechanic van parked beside a car in a snowy Saskatoon driveway, mechanic preparing to inspect the vehicle, calm confident atmosphere, no branding, no text, 4:5 vertical format.",
-    "image": "/generated/daily/2026-12-24/2026-12-24-5-competitive.png",
+    "title": "Your Car Comes to You—So You Do Not Have To Go to the Shop",
+    "caption": "Stuck in a parking lot? Waiting around a busy repair shop when your vehicle will not start? Fixaur Mobile Mechanic brings mobile service to you in Saskatoon. That convenience may help you avoid an unnecessary tow and save time spent waiting at a shop. Availability depends on your location and the vehicle issue, so contact us to find the best option for your day.",
+    "image_prompt": "Mobile mechanic servicing a car directly in a Saskatoon driveway during winter, clear convenience-focused composition, vehicle safely parked, service van nearby, realistic photography, no logos, no text",
+    "image": "/generated/daily/2026-12-25/2026-12-25-5-competitive.png",
     "status": "Draft",
     "platforms": [
       "Facebook",
